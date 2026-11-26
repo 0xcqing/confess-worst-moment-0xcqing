@@ -1,0 +1,13 @@
+{
+  "name": "u-nayyy-confess-your-worst-moment",
+  "version": "1.0.0",
+  "description": "make.fun bounty entry",
+  "main": "main.ts",
+  "scripts": {
+    "start": "npx tsx main.ts"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "tsx": "^4.7.0"
+  }
+}
